@@ -28,3 +28,7 @@ $('#sendMessageButton').on('click', function() {
     window.location = 'mailto:sangphil.k@gmail.com' + '?subject=[' + name + '] ' + subject + '&body=' + emailBody;
   }
 });
+
+$( document ).ready(function() {
+  $('#noticeModal').modal();
+});
