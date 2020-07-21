@@ -9,5 +9,6 @@
     <orderEntry type="module" module-name="MBY_Webpage" />
     <orderEntry type="module" module-name="webpage" />
     <orderEntry type="module" module-name="VALRIDGE_Webpage" />
+    <orderEntry type="module" module-name="charting_library" />
   </component>
 </module>

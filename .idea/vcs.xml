@@ -4,6 +4,7 @@
     <mapping directory="$PROJECT_DIR$/../MBY_Webpage" vcs="Git" />
     <mapping directory="$PROJECT_DIR$/../TOOK_Webpages" vcs="Git" />
     <mapping directory="$PROJECT_DIR$/../VALRIDGE_Webpage" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/../charting_library" vcs="Git" />
     <mapping directory="$PROJECT_DIR$/../phoenixAdmin-gh-pages" vcs="Git" />
     <mapping directory="$PROJECT_DIR$" vcs="Git" />
     <mapping directory="$PROJECT_DIR$/../webpage" vcs="Git" />
