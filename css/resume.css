@@ -80,6 +80,12 @@ img{
   margin-top: 100px;
 }
 
+/* On wide screens the Research intro sits beside the heading:
+   drop it so its first line falls in the top third of "RESEARCH". */
+.research-intro {
+  margin-top: 0.5rem;
+}
+
 .dev-icons {
   font-size: 3rem;
 }
