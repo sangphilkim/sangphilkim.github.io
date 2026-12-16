@@ -157,6 +157,9 @@ a:hover, a:focus, a:active {
      background-image: url(../img/map-image.png);
      background-repeat: no-repeat;
      background-position: center;
+     /* Sections stop at 100rem; on very wide screens that left a white strip
+        beside this dark section, so let it run to the right edge. */
+     max-width: none;
  }
 
  section#contact .section-heading {
