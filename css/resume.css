@@ -86,6 +86,14 @@ img{
   margin-top: 0.5rem;
 }
 
+/* Experience and Education items: always use the full width, so the logo
+   column and the title line up in every item whatever the text length.
+   Without this, browsers that leave the logo out of the width calculation
+   (e.g. Safari) shrink items with short text. */
+.resume-item .resume-content {
+  width: 100%;
+}
+
 .dev-icons {
   font-size: 3rem;
 }
