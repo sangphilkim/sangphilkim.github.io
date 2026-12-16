@@ -25,7 +25,12 @@ $('#sendMessageButton').on('click', function() {
   if (name === '' || subject === '' || emailBody === '') {
     return false;
   } else {
-    window.location = 'mailto:sangphil.k@gmail.com' + '?subject=[' + name + '] ' + subject + '&body=' + emailBody;
+    // Encode both fields so characters like & # % + and line breaks reach the mail app intact.
+    var mailSubject = '[' + name + '] ' + subject;
+    var mailBody = emailBody.replace(/\r?\n/g, '\r\n');
+    window.location = 'mailto:sangphil.k@gmail.com' +
+      '?subject=' + encodeURIComponent(mailSubject) +
+      '&body=' + encodeURIComponent(mailBody);
   }
 });
 

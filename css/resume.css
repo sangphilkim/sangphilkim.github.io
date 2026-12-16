@@ -86,12 +86,25 @@ img{
   margin-top: 0.5rem;
 }
 
+/* Keep a gap between "RESEARCH" and the intro when they sit side by side.
+   When the intro wraps below the heading this margin has no visible effect. */
+#research h2 {
+  margin-right: 1rem;
+}
+
 /* Experience and Education items: always use the full width, so the logo
    column and the title line up in every item whatever the text length.
    Without this, browsers that leave the logo out of the width calculation
    (e.g. Safari) shrink items with short text. */
 .resume-item .resume-content {
   width: 100%;
+}
+
+/* Note under the contact button: the form opens the visitor's email app. */
+.contact-note {
+  margin: 1rem 0 0;
+  font-size: 14px;
+  color: #adb5bd;
 }
 
 .dev-icons {

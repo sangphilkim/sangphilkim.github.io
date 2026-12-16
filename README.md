@@ -1,8 +1,8 @@
 # sangphilkim.github.io
 
-Personal résumé site of Sangphil Kim, served with GitHub Pages at <https://sangphilkim.github.io>.
+Personal résumé site of Philip Sangphil Kim, served with GitHub Pages at <https://sangphilkim.github.io>.
 
-> **Status:** being revived from its 2019–2020 version. Content updates are in progress; the site will be published once they are done.
+> **Status:** revived from its 2019–2020 version and live; content updates are in progress.
 
 ## Structure
 
