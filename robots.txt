@@ -1,0 +1,44 @@
+# robots.txt for https://sangphilkim.github.io
+#
+# Regular search engines may index this site.
+# AI crawlers may not collect it: not for model training, AI search,
+# or answers fetched on a user's behalf.
+#
+# This is a request, not enforcement: crawlers that ignore robots.txt
+# are not stopped by it.
+
+# AI crawlers: no access
+User-agent: GPTBot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: ClaudeBot
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: Claude-Web
+User-agent: anthropic-ai
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+User-agent: CCBot
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: Bytespider
+User-agent: meta-externalagent
+User-agent: meta-externalfetcher
+User-agent: FacebookBot
+User-agent: Amazonbot
+User-agent: cohere-ai
+User-agent: cohere-training-data-crawler
+User-agent: Diffbot
+User-agent: Omgilibot
+User-agent: ImagesiftBot
+User-agent: Timpibot
+User-agent: YouBot
+User-agent: DuckAssistBot
+User-agent: MistralAI-User
+Disallow: /
+
+# Everyone else (regular search engines): allowed, but no AI training.
+# Content-Usage follows the IETF AI preferences draft (aipref).
+User-agent: *
+Allow: /
+Content-Usage: train-ai=n

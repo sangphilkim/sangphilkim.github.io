@@ -14,6 +14,7 @@ js/index.js       contact form (mailto) and notice popup
 img/              profile photo, logos, project images
 vendor/           third-party files the page actually loads
 favicon.ico
+robots.txt        lets search engines in, asks AI crawlers to stay out
 ```
 
 There is no build step: edit the HTML, CSS and JS files directly.
